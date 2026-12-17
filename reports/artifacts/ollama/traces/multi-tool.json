@@ -1,0 +1,114 @@
+{
+  "build": "b33fd62871063284",
+  "spans": [
+    {
+      "ms": 0.53,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 1541.36,
+      "model": "qwen3:8b-q4_K_M",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 853.47,
+      "parameters": {
+        "seed": 42,
+        "context": 8192,
+        "temperature": 0
+      },
+      "cost_status": "local_hardware",
+      "input_tokens": 506,
+      "output_tokens": 18,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 17.31,
+      "tool": "get_account",
+      "stage": "tool",
+      "state": "ok"
+    },
+    {
+      "ms": 15.75,
+      "tool": "get_service_status",
+      "stage": "tool",
+      "state": "ok",
+      "service_id": "auth"
+    },
+    {
+      "ms": 0.85,
+      "stage": "memory",
+      "stale": 0,
+      "state": "ok",
+      "selected": []
+    },
+    {
+      "ms": 1374.17,
+      "model": "qwen3:8b-q4_K_M",
+      "phase": "answer",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 330.43,
+      "parameters": {
+        "seed": 42,
+        "context": 8192,
+        "temperature": 0
+      },
+      "cost_status": "local_hardware",
+      "input_tokens": 446,
+      "output_tokens": 24,
+      "max_output_tokens": 410,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 2.37,
+      "stage": "persist"
+    }
+  ],
+  "state": "completed",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.1",
+  "context": {
+    "draft": false,
+    "tools": [
+      {
+        "name": "get_account",
+        "result": {
+          "plan": "Business",
+          "region": "us",
+          "storage_used_gib": 1200,
+          "storage_limit_gib": 5000
+        }
+      },
+      {
+        "name": "get_service_status",
+        "result": {
+          "region": "us",
+          "status": "outage",
+          "service_id": "auth",
+          "incident_id": "INC-23"
+        }
+      }
+    ],
+    "memory": [],
+    "history": [],
+    "sources": [],
+    "query_chars": 48
+  },
+  "sources": [],
+  "ttft_ms": 1912.87,
+  "currency": "USD",
+  "provider": "ollama",
+  "total_ms": 2958.99,
+  "request_id": "fc81f57c6987461d8f976be6c2bc2d17",
+  "proposal_id": null,
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "75e68499dae97a6d"
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "config": "baseline",
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.49,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 299.9,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 113.11,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 510,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 21.03,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.38,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 405.86,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 155.03,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 399,
+          "output_tokens": 18,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 3.33,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 30
+      },
+      "sources": [],
+      "ttft_ms": 483.07,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 737.71,
+      "request_id": "2fab13b723cf41d4ab9c371aea2f70e8",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    },
+    "messages": 2,
+    "status": "done"
+  },
+  {
+    "config": "candidate",
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.59,
+          "stage": "history",
+          "messages": 2
+        },
+        {
+          "ms": 625.77,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 152.39,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 550,
+          "output_tokens": 30,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 13.48,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.44,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 480.85,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 228.56,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 443,
+          "output_tokens": 18,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.01,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [
+          {
+            "role": "user",
+            "chars": 30
+          },
+          {
+            "role": "assistant",
+            "chars": 42
+          }
+        ],
+        "sources": [],
+        "query_chars": 30
+      },
+      "sources": [],
+      "ttft_ms": 875.38,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 1128.75,
+      "request_id": "07e4bf4948dc470b9a8b9e2424a02959",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    },
+    "messages": 4,
+    "status": "done"
+  },
+  {
+    "config": "baseline",
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.64,
+          "stage": "history",
+          "messages": 4
+        },
+        {
+          "ms": 320.5,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 132.73,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 537,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 17.15,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.38,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 486.41,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 233.97,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 487,
+          "output_tokens": 18,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 2.94,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [
+          {
+            "role": "user",
+            "chars": 30
+          },
+          {
+            "role": "assistant",
+            "chars": 42
+          },
+          {
+            "role": "user",
+            "chars": 30
+          },
+          {
+            "role": "assistant",
+            "chars": 42
+          }
+        ],
+        "sources": [],
+        "query_chars": 30
+      },
+      "sources": [],
+      "ttft_ms": 579.23,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 834.89,
+      "request_id": "c16f3363b8fb450e89c5ca9f719b28cb",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    },
+    "messages": 6,
+    "status": "done"
+  }
+]

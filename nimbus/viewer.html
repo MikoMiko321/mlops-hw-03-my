@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Трассы NimbusDesk</title>
+<style>
+body{font:1rem system-ui;margin:2rem auto;max-width:62rem;padding:0 1rem;color:#152336;background:#f6f8fb}
+form{display:flex;flex-wrap:wrap;gap:1rem;align-items:end}
+label{display:grid;gap:.3rem}
+input,button{font:inherit;padding:.5rem;border:1px solid #9daabb;border-radius:.3rem}
+button{background:#163d6c;color:white}
+pre{background:#fff;border:1px solid #cbd5e1;padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<h1>Трассы NimbusDesk</h1>
+<form>
+<label>ID запроса<input id="id" required></label>
+<label>Токен пользователя<input id="token" type="password" required></label>
+<button>Открыть</button>
+</form>
+<label>Или загрузи экспорт JSON<input id="file" type="file" accept="application/json,.json"></label>
+<pre id="result" aria-live="polite"></pre>
+<script>
+const el = id => document.getElementById(id);
+const show = json => { el('result').textContent = JSON.stringify(json, null, 2) };
+document.querySelector('form').onsubmit = async event => {
+  event.preventDefault();
+  try {
+    const result = await fetch('/traces/' + encodeURIComponent(el('id').value), {
+      headers: {Authorization: 'Bearer ' + el('token').value}
+    });
+    show(await result.json());
+  } catch (err) { el('result').textContent = err.message }
+};
+el('file').onchange = async () => {
+  try { show(JSON.parse(await el('file').files[0].text())) }
+  catch (err) { el('result').textContent = err.message }
+};
+</script>
+</html>

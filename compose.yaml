@@ -1,0 +1,47 @@
+name: mlops-hw-03-my
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17-bookworm@sha256:3e8b3adfd27b5707128f60956f62a793c3c9326ea8cfaf0eab7adccb5d700b21
+    environment:
+      POSTGRES_DB: nimbus
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: nimbus-dev
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U nimbus -d nimbus"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+  domain:
+    build: .
+    command: [uvicorn, nimbus.domain:app, --host, 0.0.0.0, --port, "8001"]
+    env_file: [.local/tokens.env]
+    volumes: [domain:/state]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health')"]
+      interval: 3s
+      timeout: 2s
+      retries: 15
+  app:
+    build: .
+    env_file: [.local/tokens.env]
+    environment:
+      DATABASE_URL: postgresql://nimbus:nimbus-dev@db/nimbus
+      DOMAIN_URL: http://domain:8001
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      PROVIDER: ${PROVIDER:-ollama}
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11435}
+      CONFIG: ${CONFIG:-baseline}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["127.0.0.1:${NIMBUS_PORT:-8183}:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+      domain: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 3s
+      timeout: 2s
+      retries: 15
+volumes:
+  pg:
+  domain:

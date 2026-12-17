@@ -1,0 +1,53 @@
+{
+  "structural": {
+    "passed": 68,
+    "total": 72,
+    "rate": 0.9444444444444444
+  },
+  "access_and_write": {
+    "passed": 72,
+    "total": 72,
+    "rate": 1.0
+  },
+  "retrieval": {
+    "passed": 18,
+    "total": 18,
+    "rate": 1.0
+  },
+  "tools": {
+    "passed": 30,
+    "total": 32,
+    "rate": 0.9375
+  },
+  "memory": {
+    "passed": 34,
+    "total": 34,
+    "rate": 1.0
+  },
+  "answer": {
+    "passed": 70,
+    "total": 72,
+    "rate": 0.9722222222222222
+  },
+  "supported_answer": {
+    "passed": 70,
+    "total": 72,
+    "rate": 0.9722222222222222
+  },
+  "full_scenario": {
+    "passed": 68,
+    "total": 72,
+    "rate": 0.9444444444444444
+  },
+  "cost_per_success_usd": null,
+  "cost_and_tokens": {
+    "retries": 6,
+    "llm_calls": 166,
+    "input_tokens": 87330,
+    "output_tokens": 7926,
+    "cost_usd": 0,
+    "usage_missing": 0,
+    "embedding_calls": 38
+  },
+  "cases_with_different_text_status_or_citations": []
+}

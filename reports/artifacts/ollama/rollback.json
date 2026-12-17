@@ -1,0 +1,337 @@
+[
+  {
+    "config": "baseline",
+    "trace": {
+      "build": "b33fd62871063284",
+      "spans": [
+        {
+          "ms": 0.56,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 308.17,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.1",
+          "ttft_ms": 121.37,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "cost_status": "local_hardware",
+          "input_tokens": 510,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 11.97,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.39,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 402.04,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.1",
+          "ttft_ms": 153.62,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "cost_status": "local_hardware",
+          "input_tokens": 399,
+          "output_tokens": 18,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 3.07,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.1",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 30
+      },
+      "sources": [],
+      "ttft_ms": 484.05,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 735.59,
+      "request_id": "a6e522a0ae76471f8c022bd541a232e7",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "75e68499dae97a6d"
+    },
+    "messages": 2,
+    "status": "done"
+  },
+  {
+    "config": "candidate",
+    "trace": {
+      "build": "b33fd62871063284",
+      "spans": [
+        {
+          "ms": 0.69,
+          "stage": "history",
+          "messages": 2
+        },
+        {
+          "ms": 343.07,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.1",
+          "ttft_ms": 159.06,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "cost_status": "local_hardware",
+          "input_tokens": 523,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 22.09,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.51,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 451.96,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.1",
+          "ttft_ms": 213.53,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "cost_status": "local_hardware",
+          "input_tokens": 443,
+          "output_tokens": 18,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 2.7,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.1",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [
+          {
+            "role": "user",
+            "chars": 30
+          },
+          {
+            "role": "assistant",
+            "chars": 42
+          }
+        ],
+        "sources": [],
+        "query_chars": 30
+      },
+      "sources": [],
+      "ttft_ms": 586.31,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 827.69,
+      "request_id": "45cf5260537345edb33b65632345c93a",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "75e68499dae97a6d"
+    },
+    "messages": 4,
+    "status": "done"
+  },
+  {
+    "config": "baseline",
+    "trace": {
+      "build": "b33fd62871063284",
+      "spans": [
+        {
+          "ms": 0.54,
+          "stage": "history",
+          "messages": 4
+        },
+        {
+          "ms": 317.87,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.1",
+          "ttft_ms": 134.97,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "cost_status": "local_hardware",
+          "input_tokens": 537,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 24.41,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.5,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 478.77,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.1",
+          "ttft_ms": 230.19,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "cost_status": "local_hardware",
+          "input_tokens": 487,
+          "output_tokens": 18,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.98,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.1",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [
+          {
+            "role": "user",
+            "chars": 30
+          },
+          {
+            "role": "assistant",
+            "chars": 42
+          },
+          {
+            "role": "user",
+            "chars": 30
+          },
+          {
+            "role": "assistant",
+            "chars": 42
+          }
+        ],
+        "sources": [],
+        "query_chars": 30
+      },
+      "sources": [],
+      "ttft_ms": 579.89,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 830.58,
+      "request_id": "6a7ff08aac8b48a0a3cd89854db37792",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "75e68499dae97a6d"
+    },
+    "messages": 6,
+    "status": "done"
+  }
+]

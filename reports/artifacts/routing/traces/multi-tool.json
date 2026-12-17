@@ -1,0 +1,117 @@
+{
+  "build": "9c458663a1295fca",
+  "spans": [
+    {
+      "ms": 0.74,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 740.55,
+      "model": "qwen3:8b-q4_K_M",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.2",
+      "ttft_ms": 107.6,
+      "parameters": {
+        "seed": 42,
+        "context": 8192,
+        "temperature": 0
+      },
+      "prompt_key": "plan_candidate",
+      "cost_status": "local_hardware",
+      "input_tokens": 537,
+      "output_tokens": 38,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 24.73,
+      "tool": "get_account",
+      "stage": "tool",
+      "state": "ok"
+    },
+    {
+      "ms": 20.04,
+      "tool": "get_service_status",
+      "stage": "tool",
+      "state": "ok",
+      "service_id": "upload"
+    },
+    {
+      "ms": 0.52,
+      "stage": "memory",
+      "stale": 0,
+      "state": "ok",
+      "selected": []
+    },
+    {
+      "ms": 1149.6,
+      "model": "qwen3:8b-q4_K_M",
+      "phase": "answer",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.2",
+      "ttft_ms": 56.43,
+      "parameters": {
+        "seed": 42,
+        "context": 8192,
+        "temperature": 0
+      },
+      "prompt_key": "answer",
+      "cost_status": "local_hardware",
+      "input_tokens": 451,
+      "output_tokens": 68,
+      "max_output_tokens": 410,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 2.57,
+      "stage": "persist"
+    }
+  ],
+  "state": "completed",
+  "config": "candidate",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.2",
+  "context": {
+    "draft": false,
+    "tools": [
+      {
+        "name": "get_account",
+        "result": {
+          "plan": "Team",
+          "region": "eu",
+          "storage_used_gib": 480,
+          "storage_limit_gib": 500
+        }
+      },
+      {
+        "name": "get_service_status",
+        "result": {
+          "region": "eu",
+          "status": "degraded",
+          "service_id": "upload",
+          "incident_id": "INC-17"
+        }
+      }
+    ],
+    "memory": [],
+    "history": [],
+    "sources": [],
+    "query_chars": 33
+  },
+  "sources": [],
+  "ttft_ms": 853.89,
+  "currency": "USD",
+  "provider": "ollama",
+  "total_ms": 1949.67,
+  "request_id": "b5d432f7e5e24cbf84dde5f55e0ef1d7",
+  "plan_prompt": "plan_candidate",
+  "proposal_id": null,
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "c864c1e05ad20082"
+}

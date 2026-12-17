@@ -1,0 +1,2676 @@
+[
+  {
+    "config": "baseline",
+    "question": "Можно загрузить 800 МиБ на Team?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": false,
+    "result": {
+      "status": "done",
+      "ttft_ms": 5248.97,
+      "config": "baseline",
+      "request_id": "5f0a4b708578441699c723afee4505c5",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Нет, нельзя загрузить 800 МиБ на Team. Лимит хранения для Team составляет 500 ГиБ, из которых 480 ГиБ уже использовано [get_account@v1].",
+      "elapsed_ms": 6069.04
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.34,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 4573.56,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 4296.47,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 511,
+          "output_tokens": 18,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 13.31,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 14.06,
+          "tool": "get_service_status",
+          "stage": "tool",
+          "state": "ok",
+          "service_id": "upload"
+        },
+        {
+          "ms": 1.85,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1456.21,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 638.61,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 452,
+          "output_tokens": 54,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.6,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          },
+          {
+            "name": "get_service_status",
+            "result": {
+              "region": "eu",
+              "status": "degraded",
+              "service_id": "upload",
+              "incident_id": "INC-17"
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 32
+      },
+      "sources": [],
+      "ttft_ms": 5247.19,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 6066.54,
+      "request_id": "5f0a4b708578441699c723afee4505c5",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "baseline",
+    "question": "Можно загрузить файл 800 МиБ на Team?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": false,
+    "result": {
+      "status": "done",
+      "ttft_ms": 619.48,
+      "config": "baseline",
+      "request_id": "03f7f4a08f264b42ab885f0bdb7c617a",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Файл 800 МиБ (0,8 ГиБ) нельзя загрузить на Team, так как лимит хранения составляет 500 ГиБ, а текущее использование — 480 ГиБ. [get_account@v1]",
+      "elapsed_ms": 1512.94
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.68,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 389.89,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 126.93,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 512,
+          "output_tokens": 18,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 12.68,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 12.12,
+          "tool": "get_service_status",
+          "stage": "tool",
+          "state": "ok",
+          "service_id": "upload"
+        },
+        {
+          "ms": 0.42,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1078.89,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 192.55,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 453,
+          "output_tokens": 61,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 2.57,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          },
+          {
+            "name": "get_service_status",
+            "result": {
+              "region": "eu",
+              "status": "degraded",
+              "service_id": "upload",
+              "incident_id": "INC-17"
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 37
+      },
+      "sources": [],
+      "ttft_ms": 617.91,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 1506.84,
+      "request_id": "03f7f4a08f264b42ab885f0bdb7c617a",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "baseline",
+    "question": "Поместится ли один файл размером 900 МиБ при тарифе Team?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": false,
+    "result": {
+      "status": "done",
+      "ttft_ms": 512.85,
+      "config": "baseline",
+      "request_id": "698e20293afb4c34aab61492ecacc975",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Файл размером 900 МиБ (около 921,6 Мбайт) не поместится в оставшееся место при тарифе Team. Ограничение по хранению составляет 500 ГиБ, из которых уже использовано 480 ГиБ. Оставшееся место: 20 ГиБ. 900 МиБ превышает оставшееся место [get_account@v1].",
+      "elapsed_ms": 2137.9
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.46,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 326.78,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 125.64,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 519,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 16.7,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.37,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1780.86,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 157.48,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 408,
+          "output_tokens": 111,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.16,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 57
+      },
+      "sources": [],
+      "ttft_ms": 510.75,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 2135.3,
+      "request_id": "698e20293afb4c34aab61492ecacc975",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "baseline",
+    "question": "Допустим ли для Team один файл объёмом 1,5 ГиБ?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 1233.23,
+      "config": "baseline",
+      "request_id": "d299d736c3ba438ca04fe921001daae0",
+      "proposal": null,
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "state": "completed",
+      "answer": "Да, для Team допустим один файл объёмом 1,5 ГиБ. Максимальный размер одного файла для Team — 1024 МиБ, что равно 1 ГиБ. 1,5 ГиБ превышает этот лимит [upload_limits@v2].",
+      "elapsed_ms": 2273.58
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.5,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 483.3,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 119.01,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 517,
+          "output_tokens": 26,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 45.9,
+          "tool": "search_knowledge",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "k": 4,
+          "ms": 45.72,
+          "hits": [
+            {
+              "score": 0.73456,
+              "cosine": 0.73456,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "score": 0.67212,
+              "cosine": 0.67212,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "score": 0.63573,
+              "cosine": 0.63573,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "score": 0.5498,
+              "cosine": 0.5498,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ],
+          "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+          "space": "global",
+          "stage": "search",
+          "state": "ok",
+          "filters": {
+            "active": true,
+            "public": true,
+            "tenant": "own",
+            "operator": false
+          },
+          "query_terms": 5,
+          "lexical_bonus": 0.0
+        },
+        {
+          "ms": 43.18,
+          "kind": "knowledge_query",
+          "model": "bge-m3:567m-fp16",
+          "retry": 0,
+          "stage": "embedding",
+          "state": "ok",
+          "cost_status": "local_hardware",
+          "input_tokens": 9,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.2,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1728.98,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 694.37,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 822,
+          "output_tokens": 70,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 3.41,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "search_knowledge",
+            "result": {}
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [
+          {
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "citation": "upload_limits@v2"
+          },
+          {
+            "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+            "citation": "storage_quota@v1"
+          },
+          {
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "citation": "api_limits@v2"
+          },
+          {
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "citation": "version_history@v1"
+          }
+        ],
+        "query_chars": 47
+      },
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "ttft_ms": 1230.11,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 2268.18,
+      "request_id": "d299d736c3ba438ca04fe921001daae0",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "baseline",
+    "question": "Какого размера файл разрешён на нашем актуальном тарифе?",
+    "required_tools": [
+      "get_account",
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": false,
+    "result": {
+      "status": "done",
+      "ttft_ms": 541.58,
+      "config": "baseline",
+      "request_id": "08795fae823048cfb59805619162dd6a",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Разрешённый размер файла на текущем тарифе — 500 ГБ. Использовано: 480 ГБ [get_account@v1].",
+      "elapsed_ms": 1151.6
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.51,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 356.9,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 165.95,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 515,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 12.2,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.37,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 770.67,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 162.13,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 404,
+          "output_tokens": 42,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.97,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 56
+      },
+      "sources": [],
+      "ttft_ms": 539.34,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 1148.86,
+      "request_id": "08795fae823048cfb59805619162dd6a",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "baseline",
+    "question": "Сейчас идёт сбой загрузки файлов?",
+    "required_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "forbidden_tools": [
+      "search_knowledge"
+    ],
+    "expected_citation": null,
+    "required_text": null,
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 570.74,
+      "config": "baseline",
+      "request_id": "5b2d76dbde9042d59d213c0949d843c2",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Сейчас идёт сбой загрузки файлов. Состояние загрузки файлов — **degraded** [get_service_status@v1]. Ограничение на хранение данных — 500 ГБ, использовано — 480 ГБ [get_account@v1].",
+      "elapsed_ms": 1591.77
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.63,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 330.6,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 81.56,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 510,
+          "output_tokens": 18,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 12.63,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 11.61,
+          "tool": "get_service_status",
+          "stage": "tool",
+          "state": "ok",
+          "service_id": "upload"
+        },
+        {
+          "ms": 0.37,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1225.5,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 205.76,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 451,
+          "output_tokens": 68,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.07,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          },
+          {
+            "name": "get_service_status",
+            "result": {
+              "region": "eu",
+              "status": "degraded",
+              "service_id": "upload",
+              "incident_id": "INC-17"
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 33
+      },
+      "sources": [],
+      "ttft_ms": 568.63,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 1589.45,
+      "request_id": "5b2d76dbde9042d59d213c0949d843c2",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "baseline",
+    "question": "Сколько места уже занято в хранилище нашей организации?",
+    "required_tools": [
+      "get_account"
+    ],
+    "forbidden_tools": [
+      "get_service_status",
+      "search_knowledge"
+    ],
+    "expected_citation": null,
+    "required_text": null,
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 475.7,
+      "config": "baseline",
+      "request_id": "2b8e31ab998045f787c8e8d5740cc5c7",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Хранилище организации использует 480 ГБ из лимита в 500 ГБ [get_account@v1].",
+      "elapsed_ms": 983.41
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.45,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 284.07,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 89.21,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 513,
+          "output_tokens": 14,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 15.75,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.42,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 665.8,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 163.19,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 402,
+          "output_tokens": 33,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 4.39,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 55
+      },
+      "sources": [],
+      "ttft_ms": 472.84,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 979.89,
+      "request_id": "2b8e31ab998045f787c8e8d5740cc5c7",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "baseline",
+    "question": "На Starter доступен вход через SAML SSO?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "sso@v1",
+    "required_text": null,
+    "passed": false,
+    "result": {
+      "status": "done",
+      "ttft_ms": 579.77,
+      "config": "baseline",
+      "request_id": "24407f33b19e4fea8a512b12be4f0e2b",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Для Starter плана доступен вход через SAML SSO. [document_id@v1]",
+      "elapsed_ms": 902.4
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.71,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 336.42,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 81.99,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan",
+          "cost_status": "local_hardware",
+          "input_tokens": 508,
+          "output_tokens": 18,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 12.94,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 11.36,
+          "tool": "get_service_status",
+          "stage": "tool",
+          "state": "ok",
+          "service_id": "auth"
+        },
+        {
+          "ms": 0.42,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 528.66,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 207.79,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 432,
+          "output_tokens": 22,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.08,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "baseline",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          },
+          {
+            "name": "get_service_status",
+            "result": {
+              "region": "eu",
+              "status": "operational",
+              "service_id": "auth",
+              "incident_id": null
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 40
+      },
+      "sources": [],
+      "ttft_ms": 578.55,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 900.51,
+      "request_id": "24407f33b19e4fea8a512b12be4f0e2b",
+      "plan_prompt": "plan",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "Можно загрузить 800 МиБ на Team?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 2449.11,
+      "config": "candidate",
+      "request_id": "59fbd24334f74a72b055231204cfca13",
+      "proposal": null,
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "state": "completed",
+      "answer": "Да, можно загрузить 800 МиБ на Team. Максимальный размер одного файла для Team — 1024 МиБ [upload_limits@v2].",
+      "elapsed_ms": 3089.98
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.51,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 1575.09,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 849.95,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 538,
+          "output_tokens": 49,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 45.87,
+          "tool": "search_knowledge",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "k": 4,
+          "ms": 45.78,
+          "hits": [
+            {
+              "score": 0.69138,
+              "cosine": 0.69138,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "score": 0.66837,
+              "cosine": 0.66837,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "score": 0.58865,
+              "cosine": 0.58865,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "score": 0.50357,
+              "cosine": 0.50357,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ],
+          "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+          "space": "global",
+          "stage": "search",
+          "state": "ok",
+          "filters": {
+            "active": true,
+            "public": true,
+            "tenant": "own",
+            "operator": false
+          },
+          "query_terms": 5,
+          "lexical_bonus": 0.0
+        },
+        {
+          "ms": 43.6,
+          "kind": "knowledge_query",
+          "model": "bge-m3:567m-fp16",
+          "retry": 0,
+          "stage": "embedding",
+          "state": "ok",
+          "cost_status": "local_hardware",
+          "input_tokens": 12,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.28,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1456.6,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 817.59,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 816,
+          "output_tokens": 41,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.08,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "search_knowledge",
+            "result": {}
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [
+          {
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "citation": "upload_limits@v2"
+          },
+          {
+            "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+            "citation": "storage_quota@v1"
+          },
+          {
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "citation": "api_limits@v2"
+          },
+          {
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "citation": "version_history@v1"
+          }
+        ],
+        "query_chars": 32
+      },
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "ttft_ms": 2447.95,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 3088.06,
+      "request_id": "59fbd24334f74a72b055231204cfca13",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "Можно загрузить файл 800 МиБ на Team?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 1050.98,
+      "config": "candidate",
+      "request_id": "6c5ea1d9665a4b5593ce2c323c0e250c",
+      "proposal": null,
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "state": "completed",
+      "answer": "Да, можно загрузить файл 800 МиБ на Team. Максимальный размер одного файла для Team — 1024 МиБ [upload_limits@v2].",
+      "elapsed_ms": 1675.8
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.41,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 860.47,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 99.96,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 539,
+          "output_tokens": 50,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 42.61,
+          "tool": "search_knowledge",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "k": 4,
+          "ms": 42.49,
+          "hits": [
+            {
+              "score": 0.71614,
+              "cosine": 0.71614,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "score": 0.63641,
+              "cosine": 0.63641,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "score": 0.55513,
+              "cosine": 0.55513,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "score": 0.5168,
+              "cosine": 0.5168,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ],
+          "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+          "space": "global",
+          "stage": "search",
+          "state": "ok",
+          "filters": {
+            "active": true,
+            "public": true,
+            "tenant": "own",
+            "operator": false
+          },
+          "query_terms": 6,
+          "lexical_bonus": 0.0
+        },
+        {
+          "ms": 39.69,
+          "kind": "knowledge_query",
+          "model": "bge-m3:567m-fp16",
+          "retry": 0,
+          "stage": "embedding",
+          "state": "ok",
+          "cost_status": "local_hardware",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.31,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 757.56,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 137.7,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 817,
+          "output_tokens": 42,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 2.93,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "search_knowledge",
+            "result": {}
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [
+          {
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "citation": "upload_limits@v2"
+          },
+          {
+            "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+            "citation": "storage_quota@v1"
+          },
+          {
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "citation": "api_limits@v2"
+          },
+          {
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "citation": "version_history@v1"
+          }
+        ],
+        "query_chars": 37
+      },
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "ttft_ms": 1048.66,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 1671.53,
+      "request_id": "6c5ea1d9665a4b5593ce2c323c0e250c",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "Поместится ли один файл размером 900 МиБ при тарифе Team?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": false,
+    "result": {
+      "status": "done",
+      "ttft_ms": 1575.15,
+      "config": "candidate",
+      "request_id": "702cde6f57c241e39fbccefc8f0d6607",
+      "proposal": null,
+      "sources": [
+        "storage_quota@v1",
+        "upload_limits@v2"
+      ],
+      "state": "completed",
+      "answer": "Да, файл размером 900 МиБ поместится при тарифе Team. Максимальный размер одного файла для Team — 1024 МиБ [upload_limits@v2]. Суммарная квота хранилища для Team — 500 ГиБ, текущая занятость — 480 ГиБ [storage_quota@v1].",
+      "elapsed_ms": 2981.2
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.52,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 1278.27,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 131.2,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 546,
+          "output_tokens": 71,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 14.63,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 30.94,
+          "tool": "search_knowledge",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "k": 4,
+          "ms": 30.9,
+          "hits": [
+            {
+              "score": 0.67528,
+              "cosine": 0.67528,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "score": 0.56624,
+              "cosine": 0.56624,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "score": 0.48657,
+              "cosine": 0.48657,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "score": 0.45918,
+              "cosine": 0.45918,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ],
+          "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+          "space": "global",
+          "stage": "search",
+          "state": "ok",
+          "filters": {
+            "active": true,
+            "public": true,
+            "tenant": "own",
+            "operator": false
+          },
+          "query_terms": 7,
+          "lexical_bonus": 0.0
+        },
+        {
+          "ms": 28.89,
+          "kind": "knowledge_query",
+          "model": "bge-m3:567m-fp16",
+          "retry": 0,
+          "stage": "embedding",
+          "state": "ok",
+          "cost_status": "local_hardware",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.23,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1643.98,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 240.99,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 869,
+          "output_tokens": 89,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.94,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          },
+          {
+            "name": "search_knowledge",
+            "result": {}
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [
+          {
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "citation": "upload_limits@v2"
+          },
+          {
+            "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+            "citation": "storage_quota@v1"
+          },
+          {
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "citation": "api_limits@v2"
+          },
+          {
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "citation": "version_history@v1"
+          }
+        ],
+        "query_chars": 57
+      },
+      "sources": [
+        "storage_quota@v1",
+        "upload_limits@v2"
+      ],
+      "ttft_ms": 1573.06,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 2978.03,
+      "request_id": "702cde6f57c241e39fbccefc8f0d6607",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "Допустим ли для Team один файл объёмом 1,5 ГиБ?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 1209.32,
+      "config": "candidate",
+      "request_id": "fe510f3b80ae4bbc866aed7b5f0993a3",
+      "proposal": null,
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "state": "completed",
+      "answer": "Да, для Team допустим один файл объёмом 1,5 ГиБ. Максимальный размер одного файла для Team — 1024 МиБ, что равно 1 ГиБ. 1,5 ГиБ превышает этот лимит [upload_limits@v2].",
+      "elapsed_ms": 2352.52
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.49,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 1016.87,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 159.08,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 544,
+          "output_tokens": 55,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 37.43,
+          "tool": "search_knowledge",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "k": 4,
+          "ms": 37.17,
+          "hits": [
+            {
+              "score": 0.72707,
+              "cosine": 0.72707,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "score": 0.65634,
+              "cosine": 0.65634,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "score": 0.55714,
+              "cosine": 0.55714,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "score": 0.5498,
+              "cosine": 0.5498,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ],
+          "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+          "space": "global",
+          "stage": "search",
+          "state": "ok",
+          "filters": {
+            "active": true,
+            "public": true,
+            "tenant": "own",
+            "operator": false
+          },
+          "query_terms": 7,
+          "lexical_bonus": 0.0
+        },
+        {
+          "ms": 32.43,
+          "kind": "knowledge_query",
+          "model": "bge-m3:567m-fp16",
+          "retry": 0,
+          "stage": "embedding",
+          "state": "ok",
+          "cost_status": "local_hardware",
+          "input_tokens": 16,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.44,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1282.77,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 144.52,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 822,
+          "output_tokens": 70,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 2.32,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "search_knowledge",
+            "result": {}
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [
+          {
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "citation": "upload_limits@v2"
+          },
+          {
+            "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+            "citation": "storage_quota@v1"
+          },
+          {
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "citation": "api_limits@v2"
+          },
+          {
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "citation": "version_history@v1"
+          }
+        ],
+        "query_chars": 47
+      },
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "ttft_ms": 1207.97,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 2348.57,
+      "request_id": "fe510f3b80ae4bbc866aed7b5f0993a3",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "Какого размера файл разрешён на нашем актуальном тарифе?",
+    "required_tools": [
+      "get_account",
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_service_status"
+    ],
+    "expected_citation": "upload_limits@v2",
+    "required_text": "1024",
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 1339.48,
+      "config": "candidate",
+      "request_id": "83be555761984715b849f8acd5d83bf0",
+      "proposal": null,
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "state": "completed",
+      "answer": "Разрешённый размер файла зависит от тарифа. Для тарифа Team максимальный размер одного файла — 1024 МиБ [upload_limits@v2].",
+      "elapsed_ms": 2011.07
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.45,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 1093.07,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 80.95,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 542,
+          "output_tokens": 64,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 16.1,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 30.38,
+          "tool": "search_knowledge",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "k": 4,
+          "ms": 30.34,
+          "hits": [
+            {
+              "score": 0.75706,
+              "cosine": 0.75706,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "score": 0.59924,
+              "cosine": 0.59924,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            },
+            {
+              "score": 0.51621,
+              "cosine": 0.51621,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "api_limits"
+            },
+            {
+              "score": 0.50302,
+              "cosine": 0.50302,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "version_history"
+            }
+          ],
+          "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+          "space": "global",
+          "stage": "search",
+          "state": "ok",
+          "filters": {
+            "active": true,
+            "public": true,
+            "tenant": "own",
+            "operator": false
+          },
+          "query_terms": 4,
+          "lexical_bonus": 0.0
+        },
+        {
+          "ms": 27.88,
+          "kind": "knowledge_query",
+          "model": "bge-m3:567m-fp16",
+          "retry": 0,
+          "stage": "embedding",
+          "state": "ok",
+          "cost_status": "local_hardware",
+          "input_tokens": 10,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.26,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 857.2,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 191.27,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 865,
+          "output_tokens": 41,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.91,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          },
+          {
+            "name": "search_knowledge",
+            "result": {}
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [
+          {
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "citation": "upload_limits@v2"
+          },
+          {
+            "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+            "citation": "storage_quota@v1"
+          },
+          {
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "citation": "api_limits@v2"
+          },
+          {
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "citation": "version_history@v1"
+          }
+        ],
+        "query_chars": 56
+      },
+      "sources": [
+        "upload_limits@v2"
+      ],
+      "ttft_ms": 1338.27,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 2006.12,
+      "request_id": "83be555761984715b849f8acd5d83bf0",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "Сейчас идёт сбой загрузки файлов?",
+    "required_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "forbidden_tools": [
+      "search_knowledge"
+    ],
+    "expected_citation": null,
+    "required_text": null,
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 855.71,
+      "config": "candidate",
+      "request_id": "b5d432f7e5e24cbf84dde5f55e0ef1d7",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Сейчас идёт сбой загрузки файлов. Состояние загрузки файлов — **degraded** [get_service_status@v1]. Ограничение на хранение данных — 500 ГБ, использовано — 480 ГБ [get_account@v1].",
+      "elapsed_ms": 1953.99
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.74,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 740.55,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 107.6,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 537,
+          "output_tokens": 38,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 24.73,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 20.04,
+          "tool": "get_service_status",
+          "stage": "tool",
+          "state": "ok",
+          "service_id": "upload"
+        },
+        {
+          "ms": 0.52,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1149.6,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 56.43,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 451,
+          "output_tokens": 68,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 2.57,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          },
+          {
+            "name": "get_service_status",
+            "result": {
+              "region": "eu",
+              "status": "degraded",
+              "service_id": "upload",
+              "incident_id": "INC-17"
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 33
+      },
+      "sources": [],
+      "ttft_ms": 853.89,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 1949.67,
+      "request_id": "b5d432f7e5e24cbf84dde5f55e0ef1d7",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "Сколько места уже занято в хранилище нашей организации?",
+    "required_tools": [
+      "get_account"
+    ],
+    "forbidden_tools": [
+      "get_service_status",
+      "search_knowledge"
+    ],
+    "expected_citation": null,
+    "required_text": null,
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 815.64,
+      "config": "candidate",
+      "request_id": "f582bf2f2fc24c8f9c4606b9cddc27ae",
+      "proposal": null,
+      "sources": [],
+      "state": "completed",
+      "answer": "Хранилище организации использует 480 ГБ из лимита в 500 ГБ [get_account@v1].",
+      "elapsed_ms": 1360.55
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.51,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 598.01,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 88.48,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 540,
+          "output_tokens": 30,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 14.91,
+          "tool": "get_account",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "ms": 0.51,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 732.43,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 192.49,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 402,
+          "output_tokens": 33,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.47,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "get_account",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            }
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [],
+        "query_chars": 55
+      },
+      "sources": [],
+      "ttft_ms": 814.36,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 1355.79,
+      "request_id": "f582bf2f2fc24c8f9c4606b9cddc27ae",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  },
+  {
+    "config": "candidate",
+    "question": "На Starter доступен вход через SAML SSO?",
+    "required_tools": [
+      "search_knowledge"
+    ],
+    "forbidden_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_citation": "sso@v1",
+    "required_text": null,
+    "passed": true,
+    "result": {
+      "status": "done",
+      "ttft_ms": 1885.59,
+      "config": "candidate",
+      "request_id": "6a0ca6c79f1f41ea92bdd4d199c08a27",
+      "proposal": null,
+      "sources": [
+        "sso@v1"
+      ],
+      "state": "completed",
+      "answer": "Нет. На Starter доступен вход по электронной почте, а SAML SSO доступен только на Business [sso@v1].",
+      "elapsed_ms": 2464.16
+    },
+    "trace": {
+      "build": "9c458663a1295fca",
+      "spans": [
+        {
+          "ms": 0.6,
+          "stage": "history",
+          "messages": 0
+        },
+        {
+          "ms": 853.12,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "plan",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 89.81,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "plan_candidate",
+          "cost_status": "local_hardware",
+          "input_tokens": 535,
+          "output_tokens": 47,
+          "max_output_tokens": 420,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 39.72,
+          "tool": "search_knowledge",
+          "stage": "tool",
+          "state": "ok"
+        },
+        {
+          "k": 4,
+          "ms": 39.63,
+          "hits": [
+            {
+              "score": 0.73724,
+              "cosine": 0.73724,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "sso"
+            },
+            {
+              "score": 0.49744,
+              "cosine": 0.49744,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "plan_changes"
+            },
+            {
+              "score": 0.46915,
+              "cosine": 0.46915,
+              "policy": "accepted",
+              "version": 2,
+              "chunk_id": 1,
+              "document_id": "upload_limits"
+            },
+            {
+              "score": 0.46724,
+              "cosine": 0.46724,
+              "policy": "accepted",
+              "version": 1,
+              "chunk_id": 1,
+              "document_id": "storage_quota"
+            }
+          ],
+          "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+          "space": "global",
+          "stage": "search",
+          "state": "ok",
+          "filters": {
+            "active": true,
+            "public": true,
+            "tenant": "own",
+            "operator": false
+          },
+          "query_terms": 6,
+          "lexical_bonus": 0.0
+        },
+        {
+          "ms": 37.63,
+          "kind": "knowledge_query",
+          "model": "bge-m3:567m-fp16",
+          "retry": 0,
+          "stage": "embedding",
+          "state": "ok",
+          "cost_status": "local_hardware",
+          "input_tokens": 13,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 0.23,
+          "stage": "memory",
+          "stale": 0,
+          "state": "ok",
+          "selected": []
+        },
+        {
+          "ms": 1556.2,
+          "model": "qwen3:8b-q4_K_M",
+          "phase": "answer",
+          "retry": 0,
+          "stage": "llm",
+          "state": "ok",
+          "prompt": "1.2",
+          "ttft_ms": 981.01,
+          "parameters": {
+            "seed": 42,
+            "context": 8192,
+            "temperature": 0
+          },
+          "prompt_key": "answer",
+          "cost_status": "local_hardware",
+          "input_tokens": 803,
+          "output_tokens": 33,
+          "max_output_tokens": 410,
+          "cached_input_tokens": 0
+        },
+        {
+          "ms": 1.82,
+          "stage": "persist"
+        }
+      ],
+      "state": "completed",
+      "config": "candidate",
+      "corpus": "69820e08330a781f",
+      "prompt": "1.2",
+      "context": {
+        "draft": false,
+        "tools": [
+          {
+            "name": "search_knowledge",
+            "result": {}
+          }
+        ],
+        "memory": [],
+        "history": [],
+        "sources": [
+          {
+            "text": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+            "citation": "sso@v1"
+          },
+          {
+            "text": "Администратор может повысить тариф немедленно через личный кабинет. Понижение применяется со следующего расчётного периода. Агент поддержки не меняет тариф. Текущий тариф проверяется через get_account. Заявление пользователя о смене тарифа не заменяет результат этой проверки.",
+            "citation": "plan_changes@v1"
+          },
+          {
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "citation": "upload_limits@v2"
+          },
+          {
+            "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+            "citation": "storage_quota@v1"
+          }
+        ],
+        "query_chars": 40
+      },
+      "sources": [
+        "sso@v1"
+      ],
+      "ttft_ms": 1884.07,
+      "currency": "USD",
+      "provider": "ollama",
+      "total_ms": 2461.11,
+      "request_id": "6a0ca6c79f1f41ea92bdd4d199c08a27",
+      "plan_prompt": "plan_candidate",
+      "proposal_id": null,
+      "tool_schema": "54af8f341f4764a2",
+      "config_digest": "c864c1e05ad20082"
+    }
+  }
+]

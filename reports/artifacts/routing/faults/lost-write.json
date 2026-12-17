@@ -1,0 +1,34 @@
+{
+  "build": "9c458663a1295fca",
+  "error": null,
+  "spans": [
+    {
+      "ms": 216.7,
+      "tool": "create_ticket",
+      "error": "domain_transport",
+      "retry": 0,
+      "stage": "tool",
+      "state": "error"
+    },
+    {
+      "ms": 12.64,
+      "tool": "create_ticket",
+      "retry": 1,
+      "stage": "tool",
+      "state": "ok",
+      "ticket_id": "T501"
+    }
+  ],
+  "state": "completed",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.2",
+  "ttft_ms": null,
+  "currency": "USD",
+  "provider": "mock",
+  "total_ms": 235.83,
+  "request_id": "94b6fd96a1da4522a31bf0c43b198125",
+  "plan_prompt": "plan",
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "c864c1e05ad20082"
+}

@@ -1,0 +1,36 @@
+{
+  "version": {
+    "config": "candidate",
+    "provider": "ollama",
+    "build": "9c458663a1295fca",
+    "corpus": "69820e08330a781f",
+    "prompt": "1.2",
+    "plan_prompt": "plan_candidate",
+    "tool_schema": "54af8f341f4764a2",
+    "config_digest": "c864c1e05ad20082"
+  },
+  "warmup": 6,
+  "concurrency": 1,
+  "count": 30,
+  "success": 30,
+  "success_rate": 1.0,
+  "errors": {},
+  "upstream_429": 0,
+  "ttft_n": 30,
+  "ttft_p50": 762.69,
+  "ttft_p95": 3189.5,
+  "total_p50": 2186.99,
+  "total_p95": 4079.92,
+  "wall_seconds": 70.123,
+  "requests_per_second": 0.42781842027275613,
+  "success_per_second": 0.42781842027275613,
+  "cost_and_tokens": {
+    "retries": 0,
+    "llm_calls": 60,
+    "input_tokens": 30095,
+    "output_tokens": 1915,
+    "cost_usd": 0,
+    "usage_missing": 0,
+    "embedding_calls": 5
+  }
+}

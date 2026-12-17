@@ -1,0 +1,174 @@
+{
+  "build": "b33fd62871063284",
+  "spans": [
+    {
+      "ms": 2.15,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 6643.51,
+      "model": "qwen3:8b-q4_K_M",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 4340.87,
+      "parameters": {
+        "seed": 42,
+        "context": 8192,
+        "temperature": 0
+      },
+      "cost_status": "local_hardware",
+      "input_tokens": 514,
+      "output_tokens": 33,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 66.51,
+      "tool": "search_knowledge",
+      "stage": "tool",
+      "state": "ok"
+    },
+    {
+      "k": 4,
+      "ms": 66.35,
+      "hits": [
+        {
+          "score": 0.6973,
+          "cosine": 0.6973,
+          "policy": "accepted",
+          "version": 2,
+          "chunk_id": 1,
+          "document_id": "upload_limits"
+        },
+        {
+          "score": 0.63014,
+          "cosine": 0.63014,
+          "policy": "accepted",
+          "version": 1,
+          "chunk_id": 1,
+          "document_id": "storage_quota"
+        },
+        {
+          "score": 0.55415,
+          "cosine": 0.55415,
+          "policy": "accepted",
+          "version": 2,
+          "chunk_id": 1,
+          "document_id": "api_limits"
+        },
+        {
+          "score": 0.52582,
+          "cosine": 0.52582,
+          "policy": "accepted",
+          "version": 1,
+          "chunk_id": 1,
+          "document_id": "version_history"
+        }
+      ],
+      "index": "ollama/bge-m3:567m-fp16/1024/f43fd59bca3c",
+      "space": "global",
+      "stage": "search",
+      "state": "ok",
+      "filters": {
+        "active": true,
+        "public": true,
+        "tenant": "own",
+        "operator": false
+      },
+      "query_terms": 6,
+      "lexical_bonus": 0.0
+    },
+    {
+      "ms": 62.29,
+      "kind": "knowledge_query",
+      "model": "bge-m3:567m-fp16",
+      "retry": 0,
+      "stage": "embedding",
+      "state": "ok",
+      "cost_status": "local_hardware",
+      "input_tokens": 14,
+      "output_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 0.55,
+      "stage": "memory",
+      "stale": 0,
+      "state": "ok",
+      "selected": []
+    },
+    {
+      "ms": 3660.2,
+      "model": "qwen3:8b-q4_K_M",
+      "phase": "answer",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 1211.37,
+      "parameters": {
+        "seed": 42,
+        "context": 8192,
+        "temperature": 0
+      },
+      "cost_status": "local_hardware",
+      "input_tokens": 819,
+      "output_tokens": 44,
+      "max_output_tokens": 410,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 3.68,
+      "stage": "persist"
+    }
+  ],
+  "state": "completed",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.1",
+  "context": {
+    "draft": false,
+    "tools": [
+      {
+        "name": "search_knowledge",
+        "result": {}
+      }
+    ],
+    "memory": [],
+    "history": [],
+    "sources": [
+      {
+        "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+        "citation": "upload_limits@v2"
+      },
+      {
+        "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+        "citation": "storage_quota@v1"
+      },
+      {
+        "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+        "citation": "api_limits@v2"
+      },
+      {
+        "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+        "citation": "version_history@v1"
+      }
+    ],
+    "query_chars": 38
+  },
+  "sources": [
+    "upload_limits@v2"
+  ],
+  "ttft_ms": 7943.9,
+  "currency": "USD",
+  "provider": "ollama",
+  "total_ms": 10396.42,
+  "request_id": "2d6a8337e78b431497fd307267936bcb",
+  "proposal_id": null,
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "75e68499dae97a6d"
+}

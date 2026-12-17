@@ -1,0 +1,81 @@
+{
+  "build": "b33fd62871063284",
+  "error": null,
+  "spans": [
+    {
+      "ms": 0.38,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 0.01,
+      "model": "fixture-v1",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 0.01,
+      "parameters": {},
+      "cost_status": "usage_unavailable",
+      "input_tokens": null,
+      "output_tokens": 0,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 11.66,
+      "tool": "get_account",
+      "stage": "tool",
+      "state": "ok"
+    },
+    {
+      "ms": 1.61,
+      "stage": "memory",
+      "stale": 0,
+      "state": "ok",
+      "selected": []
+    },
+    {
+      "ms": 1.42,
+      "model": "fixture-v1",
+      "phase": "answer",
+      "retry": 0,
+      "stage": "llm",
+      "state": "cancelled",
+      "prompt": "1.1",
+      "parameters": {},
+      "cost_status": "usage_unavailable",
+      "max_output_tokens": 410
+    }
+  ],
+  "state": "cancelled",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.1",
+  "context": {
+    "draft": false,
+    "tools": [
+      {
+        "name": "get_account",
+        "result": {
+          "plan": "Team",
+          "region": "eu",
+          "storage_used_gib": 480,
+          "storage_limit_gib": 500
+        }
+      }
+    ],
+    "memory": [],
+    "history": [],
+    "sources": [],
+    "query_chars": 23
+  },
+  "ttft_ms": 18.8,
+  "currency": "USD",
+  "provider": "mock",
+  "total_ms": 20.23,
+  "request_id": "303969614f55421bb250a3b64e3b90a9",
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "75e68499dae97a6d"
+}

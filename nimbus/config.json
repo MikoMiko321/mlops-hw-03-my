@@ -1,0 +1,10 @@
+{
+  "versions": {
+    "baseline": {"lexical_bonus": 0.0, "plan_prompt": "plan"},
+    "candidate": {"lexical_bonus": 0.0, "plan_prompt": "plan_candidate"}
+  },
+  "limits": {"seconds": 60, "provider_timeout": 18, "tool_timeout": 3, "parallel": 8, "model_attempts": 4, "tools": 5, "steps": 5, "retries": 1, "plan_tokens": 420, "answer_tokens": 410, "input_bytes": 12000, "top_k": 4, "memory_k": 3, "chunk_chars": 420},
+  "openai": {"model": "gpt-6.1-terra", "embedding": "text-embedding-3-small", "dimensions": 1024, "input_usd_m": 1.0, "cached_usd_m": 0.05, "output_usd_m": 5.0, "embedding_usd_m": 0.02, "reasoning_effort": "none"},
+  "ollama": {"model": "qwen3:8b-q4_K_M", "embedding": "bge-m3:567m-fp16", "dimensions": 1024, "temperature": 0, "seed": 42, "context": 8192},
+  "mock": {"model": "fixture-v1", "embedding": "fixture-hash-v1", "dimensions": 1024}
+}

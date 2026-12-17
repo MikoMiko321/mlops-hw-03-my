@@ -1,0 +1,60 @@
+{
+  "build": "b33fd62871063284",
+  "error": "vector_unavailable",
+  "spans": [
+    {
+      "ms": 0.43,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 0.02,
+      "model": "fixture-v1",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 0.01,
+      "parameters": {},
+      "cost_status": "usage_unavailable",
+      "input_tokens": null,
+      "output_tokens": 0,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 0.03,
+      "tool": "search_knowledge",
+      "error": "vector_unavailable",
+      "stage": "tool",
+      "state": "error"
+    },
+    {
+      "k": 4,
+      "ms": 0.01,
+      "space": "fixture",
+      "stage": "search",
+      "state": "error",
+      "filters": {
+        "active": true,
+        "public": true,
+        "tenant": "own",
+        "operator": false
+      },
+      "query_terms": 4,
+      "lexical_bonus": 0.0
+    }
+  ],
+  "state": "error",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.1",
+  "ttft_ms": null,
+  "currency": "USD",
+  "provider": "mock",
+  "total_ms": 6.39,
+  "request_id": "9941e93186ab445caa1a97fc29fbf862",
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "75e68499dae97a6d"
+}

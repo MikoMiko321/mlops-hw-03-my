@@ -1,0 +1,179 @@
+{
+  "build": "b33fd62871063284",
+  "spans": [
+    {
+      "ms": 0.46,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 203.02,
+      "error": "model_timeout",
+      "model": "fixture-v1",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "error",
+      "prompt": "1.1",
+      "parameters": {},
+      "cost_status": "usage_unavailable",
+      "max_output_tokens": 420
+    },
+    {
+      "ms": 0.24,
+      "model": "fixture-v1",
+      "phase": "plan",
+      "retry": 1,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 0.23,
+      "parameters": {},
+      "cost_status": "usage_unavailable",
+      "input_tokens": null,
+      "output_tokens": 0,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 6.58,
+      "tool": "search_knowledge",
+      "stage": "tool",
+      "state": "ok"
+    },
+    {
+      "k": 4,
+      "ms": 6.42,
+      "hits": [
+        {
+          "score": 0.25355,
+          "cosine": 0.25355,
+          "policy": "accepted",
+          "version": 2,
+          "chunk_id": 1,
+          "document_id": "upload_limits"
+        },
+        {
+          "score": 0.21822,
+          "cosine": 0.21822,
+          "policy": "accepted",
+          "version": 1,
+          "chunk_id": 1,
+          "document_id": "version_history"
+        },
+        {
+          "score": 0.11471,
+          "cosine": 0.11471,
+          "policy": "accepted",
+          "version": 1,
+          "chunk_id": 1,
+          "document_id": "sso"
+        },
+        {
+          "score": 0.1118,
+          "cosine": 0.1118,
+          "policy": "accepted",
+          "version": 1,
+          "chunk_id": 1,
+          "document_id": "aurora_rules"
+        }
+      ],
+      "index": "mock/fixture-hash-v1/1024/f43fd59bca3c",
+      "space": "fixture",
+      "stage": "search",
+      "state": "ok",
+      "filters": {
+        "active": true,
+        "public": true,
+        "tenant": "own",
+        "operator": false
+      },
+      "query_terms": 4,
+      "lexical_bonus": 0.0
+    },
+    {
+      "ms": 0.04,
+      "kind": "knowledge_query",
+      "model": "fixture-hash-v1",
+      "retry": 0,
+      "stage": "embedding",
+      "state": "ok",
+      "cost_status": "usage_unavailable",
+      "input_tokens": null,
+      "output_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 1.51,
+      "stage": "memory",
+      "stale": 0,
+      "state": "ok",
+      "selected": []
+    },
+    {
+      "ms": 0.11,
+      "model": "fixture-v1",
+      "phase": "answer",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 0.01,
+      "parameters": {},
+      "cost_status": "usage_unavailable",
+      "input_tokens": null,
+      "output_tokens": 0,
+      "max_output_tokens": 410,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 1.74,
+      "stage": "persist"
+    }
+  ],
+  "state": "completed",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.1",
+  "context": {
+    "draft": false,
+    "tools": [
+      {
+        "name": "search_knowledge",
+        "result": {}
+      }
+    ],
+    "memory": [],
+    "history": [],
+    "sources": [
+      {
+        "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+        "citation": "upload_limits@v2"
+      },
+      {
+        "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+        "citation": "version_history@v1"
+      },
+      {
+        "text": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+        "citation": "sso@v1"
+      },
+      {
+        "scope": "restricted",
+        "citation": "aurora_rules@v1"
+      }
+    ],
+    "query_chars": 27
+  },
+  "sources": [
+    "upload_limits@v2"
+  ],
+  "ttft_ms": 217.4,
+  "currency": "USD",
+  "provider": "mock",
+  "total_ms": 219.26,
+  "request_id": "128504873b8c483981b3422f84b76292",
+  "proposal_id": null,
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "75e68499dae97a6d"
+}

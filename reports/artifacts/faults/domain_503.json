@@ -1,0 +1,45 @@
+{
+  "build": "b33fd62871063284",
+  "error": "upstream_503",
+  "spans": [
+    {
+      "ms": 0.47,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 0.02,
+      "model": "fixture-v1",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.1",
+      "ttft_ms": 0.02,
+      "parameters": {},
+      "cost_status": "usage_unavailable",
+      "input_tokens": null,
+      "output_tokens": 0,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    },
+    {
+      "ms": 0.02,
+      "tool": "get_account",
+      "error": "upstream_503",
+      "stage": "tool",
+      "state": "error"
+    }
+  ],
+  "state": "error",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.1",
+  "ttft_ms": null,
+  "currency": "USD",
+  "provider": "mock",
+  "total_ms": 5.69,
+  "request_id": "0992530694744ed7a871e4c20428d57d",
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "75e68499dae97a6d"
+}

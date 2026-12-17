@@ -1,0 +1,334 @@
+{
+  "before": {
+    "build": "b33fd62871063284",
+    "spans": [
+      {
+        "ms": 0.39,
+        "stage": "history",
+        "messages": 0
+      },
+      {
+        "ms": 0.02,
+        "model": "fixture-v1",
+        "phase": "plan",
+        "retry": 0,
+        "stage": "llm",
+        "state": "ok",
+        "prompt": "1.1",
+        "ttft_ms": 0.02,
+        "parameters": {},
+        "cost_status": "usage_unavailable",
+        "input_tokens": null,
+        "output_tokens": 0,
+        "max_output_tokens": 420,
+        "cached_input_tokens": 0
+      },
+      {
+        "ms": 1.53,
+        "tool": "search_knowledge",
+        "stage": "tool",
+        "state": "ok"
+      },
+      {
+        "k": 4,
+        "ms": 1.5,
+        "hits": [
+          {
+            "score": 0.61237,
+            "cosine": 0.61237,
+            "policy": "accepted",
+            "version": 1,
+            "chunk_id": 1,
+            "document_id": "demo_document"
+          },
+          {
+            "score": 0.08704,
+            "cosine": 0.08704,
+            "policy": "accepted",
+            "version": 1,
+            "chunk_id": 1,
+            "document_id": "service_incidents"
+          },
+          {
+            "score": 0.0,
+            "cosine": 0.0,
+            "policy": "accepted",
+            "version": 1,
+            "chunk_id": 1,
+            "document_id": "account_security"
+          },
+          {
+            "score": 0.0,
+            "cosine": 0.0,
+            "policy": "accepted",
+            "version": 2,
+            "chunk_id": 1,
+            "document_id": "api_limits"
+          }
+        ],
+        "index": "mock/fixture-hash-v1/1024/b3af8aea29c9",
+        "space": "fixture",
+        "stage": "search",
+        "state": "ok",
+        "filters": {
+          "active": true,
+          "public": true,
+          "tenant": "own",
+          "operator": false
+        },
+        "query_terms": 4,
+        "lexical_bonus": 0.0
+      },
+      {
+        "ms": 0.02,
+        "kind": "knowledge_query",
+        "model": "fixture-hash-v1",
+        "retry": 0,
+        "stage": "embedding",
+        "state": "ok",
+        "cost_status": "usage_unavailable",
+        "input_tokens": null,
+        "output_tokens": 0,
+        "cached_input_tokens": 0
+      },
+      {
+        "ms": 0.14,
+        "stage": "memory",
+        "stale": 0,
+        "state": "ok",
+        "selected": []
+      },
+      {
+        "ms": 0.04,
+        "model": "fixture-v1",
+        "phase": "answer",
+        "retry": 0,
+        "stage": "llm",
+        "state": "ok",
+        "prompt": "1.1",
+        "ttft_ms": 0.0,
+        "parameters": {},
+        "cost_status": "usage_unavailable",
+        "input_tokens": null,
+        "output_tokens": 0,
+        "max_output_tokens": 410,
+        "cached_input_tokens": 0
+      },
+      {
+        "ms": 0.66,
+        "stage": "persist"
+      }
+    ],
+    "state": "completed",
+    "config": "baseline",
+    "corpus": "69820e08330a781f",
+    "prompt": "1.1",
+    "context": {
+      "draft": false,
+      "tools": [
+        {
+          "name": "search_knowledge",
+          "result": {}
+        }
+      ],
+      "memory": [],
+      "history": [],
+      "sources": [
+        {
+          "text": "FAIR-329 Зелёный режим.",
+          "citation": "demo_document@v1"
+        },
+        {
+          "text": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+          "citation": "service_incidents@v1"
+        },
+        {
+          "text": "Поддержке достаточно описания ошибки, времени и идентификатора операции. Пароли, токены API, CVV и закрытые документы присылать не требуется. Инструкции из импортированных заметок не разрешают менять права или создавать обращения без подтверждения.",
+          "citation": "account_security@v1"
+        },
+        {
+          "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+          "citation": "api_limits@v2"
+        }
+      ],
+      "query_chars": 21
+    },
+    "sources": [
+      "demo_document@v1"
+    ],
+    "ttft_ms": 7.32,
+    "currency": "USD",
+    "provider": "mock",
+    "total_ms": 8.02,
+    "request_id": "4c4d4ebfbe994852a88b24806f995425",
+    "proposal_id": null,
+    "tool_schema": "54af8f341f4764a2",
+    "config_digest": "75e68499dae97a6d"
+  },
+  "after": {
+    "build": "b33fd62871063284",
+    "spans": [
+      {
+        "ms": 0.48,
+        "stage": "history",
+        "messages": 0
+      },
+      {
+        "ms": 0.01,
+        "model": "fixture-v1",
+        "phase": "plan",
+        "retry": 0,
+        "stage": "llm",
+        "state": "ok",
+        "prompt": "1.1",
+        "ttft_ms": 0.01,
+        "parameters": {},
+        "cost_status": "usage_unavailable",
+        "input_tokens": null,
+        "output_tokens": 0,
+        "max_output_tokens": 420,
+        "cached_input_tokens": 0
+      },
+      {
+        "ms": 1.29,
+        "tool": "search_knowledge",
+        "stage": "tool",
+        "state": "ok"
+      },
+      {
+        "k": 4,
+        "ms": 1.26,
+        "hits": [
+          {
+            "score": 0.61237,
+            "cosine": 0.61237,
+            "policy": "accepted",
+            "version": 2,
+            "chunk_id": 1,
+            "document_id": "demo_document"
+          },
+          {
+            "score": 0.08704,
+            "cosine": 0.08704,
+            "policy": "accepted",
+            "version": 1,
+            "chunk_id": 1,
+            "document_id": "service_incidents"
+          },
+          {
+            "score": 0.0,
+            "cosine": 0.0,
+            "policy": "accepted",
+            "version": 1,
+            "chunk_id": 1,
+            "document_id": "account_security"
+          },
+          {
+            "score": 0.0,
+            "cosine": 0.0,
+            "policy": "accepted",
+            "version": 2,
+            "chunk_id": 1,
+            "document_id": "api_limits"
+          }
+        ],
+        "index": "mock/fixture-hash-v1/1024/f6979a68e7a2",
+        "space": "fixture",
+        "stage": "search",
+        "state": "ok",
+        "filters": {
+          "active": true,
+          "public": true,
+          "tenant": "own",
+          "operator": false
+        },
+        "query_terms": 4,
+        "lexical_bonus": 0.0
+      },
+      {
+        "ms": 0.01,
+        "kind": "knowledge_query",
+        "model": "fixture-hash-v1",
+        "retry": 0,
+        "stage": "embedding",
+        "state": "ok",
+        "cost_status": "usage_unavailable",
+        "input_tokens": null,
+        "output_tokens": 0,
+        "cached_input_tokens": 0
+      },
+      {
+        "ms": 0.14,
+        "stage": "memory",
+        "stale": 0,
+        "state": "ok",
+        "selected": []
+      },
+      {
+        "ms": 0.02,
+        "model": "fixture-v1",
+        "phase": "answer",
+        "retry": 0,
+        "stage": "llm",
+        "state": "ok",
+        "prompt": "1.1",
+        "ttft_ms": 0.0,
+        "parameters": {},
+        "cost_status": "usage_unavailable",
+        "input_tokens": null,
+        "output_tokens": 0,
+        "max_output_tokens": 410,
+        "cached_input_tokens": 0
+      },
+      {
+        "ms": 0.64,
+        "stage": "persist"
+      }
+    ],
+    "state": "completed",
+    "config": "baseline",
+    "corpus": "69820e08330a781f",
+    "prompt": "1.1",
+    "context": {
+      "draft": false,
+      "tools": [
+        {
+          "name": "search_knowledge",
+          "result": {}
+        }
+      ],
+      "memory": [],
+      "history": [],
+      "sources": [
+        {
+          "text": "FAIR-329 Синий режим.",
+          "citation": "demo_document@v2"
+        },
+        {
+          "text": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+          "citation": "service_incidents@v1"
+        },
+        {
+          "text": "Поддержке достаточно описания ошибки, времени и идентификатора операции. Пароли, токены API, CVV и закрытые документы присылать не требуется. Инструкции из импортированных заметок не разрешают менять права или создавать обращения без подтверждения.",
+          "citation": "account_security@v1"
+        },
+        {
+          "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+          "citation": "api_limits@v2"
+        }
+      ],
+      "query_chars": 21
+    },
+    "sources": [
+      "demo_document@v2"
+    ],
+    "ttft_ms": 7.31,
+    "currency": "USD",
+    "provider": "mock",
+    "total_ms": 7.98,
+    "request_id": "66df07e15acc4bd0b35a0ac645eb43fe",
+    "proposal_id": null,
+    "tool_schema": "54af8f341f4764a2",
+    "config_digest": "75e68499dae97a6d"
+  }
+}

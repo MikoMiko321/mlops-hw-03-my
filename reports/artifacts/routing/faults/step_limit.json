@@ -1,0 +1,40 @@
+{
+  "build": "9c458663a1295fca",
+  "error": "step_budget",
+  "spans": [
+    {
+      "ms": 0.4,
+      "stage": "history",
+      "messages": 0
+    },
+    {
+      "ms": 0.01,
+      "model": "fixture-v1",
+      "phase": "plan",
+      "retry": 0,
+      "stage": "llm",
+      "state": "ok",
+      "prompt": "1.2",
+      "ttft_ms": 0.01,
+      "parameters": {},
+      "prompt_key": "plan",
+      "cost_status": "usage_unavailable",
+      "input_tokens": null,
+      "output_tokens": 0,
+      "max_output_tokens": 420,
+      "cached_input_tokens": 0
+    }
+  ],
+  "state": "error",
+  "config": "baseline",
+  "corpus": "69820e08330a781f",
+  "prompt": "1.2",
+  "ttft_ms": null,
+  "currency": "USD",
+  "provider": "mock",
+  "total_ms": 5.52,
+  "request_id": "d91dce7e50df47a0947f1ac57e68bca1",
+  "plan_prompt": "plan",
+  "tool_schema": "54af8f341f4764a2",
+  "config_digest": "c864c1e05ad20082"
+}
